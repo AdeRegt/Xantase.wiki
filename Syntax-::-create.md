@@ -12,5 +12,6 @@ types:
     2. subtype: number
 2. node
     1. all HTML tags
+3. query (jquery query)
 Name can be anything you want, but it should not include any spaces
 setvar = see setvar type but you can leave the ``` of [varname] ``` part
